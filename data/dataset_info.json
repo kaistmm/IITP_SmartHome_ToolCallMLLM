@@ -1,0 +1,11 @@
+{
+  "simuhome_toolcall_trainset_sampled": {
+    "file_name": "simuhome_toolcall_trainset_sampled.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "system": "system",
+      "tools": "tools"
+    }
+  }
+}

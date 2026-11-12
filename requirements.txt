@@ -1,0 +1,13 @@
+# Training, LoRA merging and the generation smoke test (sft/).
+# Tested with Python 3.12, torch 2.10.0+cu128, transformers 4.57.3, peft 0.18.1, accelerate 1.13.0.
+torch>=2.4
+transformers==4.57.3
+peft>=0.18.1
+accelerate>=1.0
+huggingface_hub
+# Optional, only for `sft/train.py --quant_bits 4|8`:
+# bitsandbytes>=0.45
+
+# Serving for the benchmark (eval/serve_vllm.sh) needs vLLM, tested with vllm==0.19.1. Install it in
+# a separate environment if its torch pin conflicts with the one above.
+# SimuHome itself is installed by eval/setup_simuhome.sh into its own uv environment (Python 3.13).
