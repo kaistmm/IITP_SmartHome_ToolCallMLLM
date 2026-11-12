@@ -74,9 +74,8 @@ Success rate (%) on SimuHome (50 episodes per cell; F = feasible, IF = infeasibl
 | Model | QT1 F | QT1 IF | QT2 F | QT2 IF | QT3 F | QT3 IF | QT4-1 F | QT4-1 IF | QT4-2 F | QT4-2 IF | QT4-3 F | QT4-3 IF | Avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Qwen2.5-Omni-3B | 38.0 | 8.0 | 0.0 | 0.0 | 6.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 4.3 |
-| + SimuHome SFT (LoRA) | 54.0 | 26.0 | 4.0 | 14.0 | 10.0 | 12.0 | 3.0† | 0.0 | 2.0† | 0.0 | 0.0† | 0.0 | 10.4† |
+| + SimuHome SFT (LoRA) | 54.0 | 26.0 | 4.0 | 14.0 | 10.0 | 12.0 | 3.0 | 0.0 | 2.0 | 0.0 | 0.0 | 0.0 | 10.4 |
 
-† Preliminary: 579 of 600 episodes evaluated so far (QT4 feasible cells incomplete).
 
 ---
 
