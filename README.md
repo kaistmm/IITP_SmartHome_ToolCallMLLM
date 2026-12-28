@@ -87,7 +87,10 @@ python sft/generate.py --model outputs/qwen25omni_3b_simuhome_merged --query "Tu
 ```
 
 ---
+### Acknowledgments
+This work was supported by Institute of Information & communications Technology Planning & Evaluation (IITP) grant funded by the Korea government (MSIT) (RS-2025-02215122, Development and Demonstration of Lightweight AI Model for Smart Homes).
 
+---
 ### 📚 Reference
 
 SimuHome Benchmark (CC BY-NC-ND 4.0):
