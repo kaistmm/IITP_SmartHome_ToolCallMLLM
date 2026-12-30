@@ -35,7 +35,7 @@ bash scripts/train_lora.sh
 ```
 LoRA (r=16, alpha=32) on the Thinker LLM, lr 5e-5, 3 epochs, effective batch size 8. The adapter is saved to `outputs/qwen25omni_3b_simuhome_lora` (about 10 minutes on two 24 GB GPUs). If multi-GPU training fails in NCCL, add `DDP_BACKEND=gloo`.
 
-To skip training, download our adapter `qwen25omni_3b_toolcall_lora.tar.gz` https://drive.google.com/file/d/1CCkIGBz4njJh8RJDxITXwpMmq8QON10x/view and use the extracted folder as `--adapter_dir` below.
+To skip training, download our adapter `qwen25omni_3b_toolcall_lora.tar.gz` https://mmai.io/projects/iitp/qwen25omni_3b_toolcall_lora.tar.gz and use the extracted folder as `--adapter_dir` below.
 
 ### 4. Merge LoRA
 Merge the adapter into a full Qwen2.5-Omni checkpoint for vLLM (runs on CPU, about 16 GB RAM):
